@@ -1,146 +1,65 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:a855f7&height=200&section=header&text=RAHUL%20SHARMA&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20•%20Player%20One&descAlignY=64&descSize=18" width="100%"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C084FC&center=true&vCenter=true&width=560&lines=%3E+booting+rahul.exe...;%3E+turning+caffeine+into+scalable+apps+☕;%3E+clean+architecture+%3E+spaghetti+🍝;%3E+status%3A+open+to+cool+projects+🚀" alt="typing" />
-</a>
-
-[![Email](https://img.shields.io/badge/Hit_me_up-rahulanku1902@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulanku1902@gmail.com)
-
-</div>
-
-<br/>
-
-## 🖥️ `whoami`
-
-```bash
-rahul@dev:~$ whoami
-> Rahul Sharma — Full-Stack Developer
-
-rahul@dev:~$ cat mission.txt
-> Build scalable, fast, clean web apps people actually enjoy using.
-
-rahul@dev:~$ ls skills/
-> frontend/  backend/  databases/  devops/  vibes/
-
-rahul@dev:~$ echo $STATUS
-> 🟢 online · caffeinated · shipping
-```
-
-<br/>
-
-## 🎮 Player Card
-
-```text
-╔══════════════════════════════════════════════╗
-║  PLAYER      : Rahul Sharma                  ║
-║  CLASS       : Full-Stack Developer 🧙‍♂️        ║
-║  GUILD       : Open Source & Side Projects   ║
-║  LOCATION    : Patiala, Punjab 🇮🇳             ║
-║  WEAPON      : JavaScript ⚔️                  ║
-║  POTION      : Chai / Coffee ☕               ║
-╠══════════════════════════════════════════════╣
-║  ⚛️  Frontend    ████████░░   80              ║
-║  ⚙️  Backend     ████████░░   80              ║
-║  🗄️  Databases   ███████░░░   70              ║
-║  🚀 Performance ████████░░   80              ║
-║  🎨 UI Sense    ███████░░░   70              ║
-║  🐛 Bug Slaying █████████░   90              ║
-╠══════════════════════════════════════════════╣
-║  🎯 Current Quest : Level up System Design   ║
-╚══════════════════════════════════════════════╝
-```
-
-> *Self-rated, 100% vibes-based. Adjust the bars to match your real confidence.*
-
-<br/>
-
-## 🧰 Loadout
-
-<div align="center">
-
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=js,ts,php,py,html,css&theme=dark" /><br/><br/>
-
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,bootstrap,sass,materialui,vite&theme=dark" /><br/><br/>
-
-**Backend**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,graphql&theme=dark" /><br/><br/>
-
-**Databases**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis,prisma,firebase,supabase&theme=dark" /><br/><br/>
-
-**DevOps & Cloud**<br/>
-<img src="https://skillicons.dev/icons?i=docker,aws,nginx,githubactions,vercel,netlify,linux&theme=dark" /><br/><br/>
-
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,jest,sentry,figma,npm,eslint,prettier&theme=dark" />
-
-</div>
-
-<details>
-<summary><b>🔍 Also in my toolkit (click to expand)</b></summary>
-<br/>
-
-`React Query` · `React Router` · `React Hook Form` · `Semantic UI React` · `Framer Motion` · `Socket.io` · `JWT Auth` · `REST APIs` · `Nodemon`
-
-</details>
-
-<br/>
-
-
-## 🧠 Rules I Code By
-
-```diff
-+ Readable code beats clever code
-+ If it's slow, profile it. Don't guess
-+ Cache smart, query smarter
-+ Test the scary parts first
-+ Ship small, ship often
-- No 3000-line files
-- No "fixed final FINAL v2" commits
-```
-
-<br/>
-
-## 💬 My Commit Messages, Honestly
-
-```bash
-git commit -m "fixed bug"
-git commit -m "fixed the fix"
-git commit -m "why does this work??"
-git commit -m "ok now it actually works (I think)"
-git commit -m "refactor: future me, you're welcome 🙏"
-```
-
-<br/>
-
-## 🎧 Currently
-
-| | |
-|---|---|
-| 🔭 **Building** | Scalable full-stack apps with Next.js + Node.js |
-| 🌱 **Learning** | TypeScript, System Design, Docker |
-| ⚡ **Obsessed with** | Performance: caching, lazy loading, query tuning |
-| 🤝 **Open to** | Collabs, freelance gigs, cool side projects |
-| ☕ **Fuel** | Unlimited |
-
-<br/>
-
-<div align="center">
-
-## 📡 Press Start to Connect
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rahulanku1902@gmail.com)
-<!-- Add when ready:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-A855F7?style=for-the-badge&logo=vercel&logoColor=white)](https://your-site.com)
--->
-
-<sub>🎮 GAME OVER? Nah. Insert coffee to continue. ☕</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:a855f7,50:302b63,100:0f0c29&height=110&section=footer" width="100%"/>
-
-</div>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" shape-rendering="crispEdges" font-family="'Courier New', Courier, monospace" xmlns:c2pa="http://c2pa.org/manifest">
+<style>
+.scroll{animation:sc 9s linear infinite} @keyframes sc{from{transform:translateY(0)}to{transform:translateY(-112px)}}
+.blink{animation:bl 1s steps(1) infinite} @keyframes bl{50%{opacity:0}}
+.z{animation:zz 3s ease-in-out infinite} @keyframes zz{0%,100%{transform:translateY(0);opacity:.9}50%{transform:translateY(-8px);opacity:.3}}
+.steam{animation:st 2.4s ease-in-out infinite} @keyframes st{0%{transform:translateY(0);opacity:.8}100%{transform:translateY(-14px);opacity:0}}
+.sun{animation:sn 4s steps(2) infinite} @keyframes sn{50%{opacity:.75}}
+.cloud{animation:cl 14s linear infinite} @keyframes cl{from{transform:translateX(-30px)}to{transform:translateX(150px)}}
+.tick{transform-origin:822px 67px;animation:tk 12s linear infinite} @keyframes tk{to{transform:rotate(360deg)}}
+</style>
+<defs><clipPath id="scr"><rect x="340" y="105" width="220" height="90"/></clipPath><clipPath id="win"><rect x="48" y="38" width="154" height="124"/></clipPath></defs>
+<rect width="900" height="360" fill="#1b2140"/>
+<rect x="0" y="0" width="20" height="300" fill="#151a33"/><rect x="60" y="0" width="20" height="300" fill="#151a33"/><rect x="120" y="0" width="20" height="300" fill="#151a33"/><rect x="180" y="0" width="20" height="300" fill="#151a33"/><rect x="240" y="0" width="20" height="300" fill="#151a33"/><rect x="300" y="0" width="20" height="300" fill="#151a33"/><rect x="360" y="0" width="20" height="300" fill="#151a33"/><rect x="420" y="0" width="20" height="300" fill="#151a33"/><rect x="480" y="0" width="20" height="300" fill="#151a33"/><rect x="540" y="0" width="20" height="300" fill="#151a33"/><rect x="600" y="0" width="20" height="300" fill="#151a33"/><rect x="660" y="0" width="20" height="300" fill="#151a33"/><rect x="720" y="0" width="20" height="300" fill="#151a33"/><rect x="780" y="0" width="20" height="300" fill="#151a33"/><rect x="840" y="0" width="20" height="300" fill="#151a33"/>
+<rect y="300" width="900" height="60" fill="#6b4423"/>
+<rect x="0" y="318" width="900" height="3" fill="#4f3118"/><rect x="0" y="336" width="900" height="3" fill="#4f3118"/>
+<rect y="296" width="900" height="6" fill="#4f3118"/>
+<!-- window -->
+<rect x="40" y="30" width="170" height="140" fill="#5a3a1e"/>
+<rect x="48" y="38" width="154" height="124" fill="#6cc3ff"/>
+<g clip-path="url(#win)"><rect class="sun" x="150" y="52" width="30" height="30" fill="#ffd93b"/>
+<g class="cloud"><rect x="60" y="60" width="40" height="10" fill="#fff"/><rect x="68" y="52" width="24" height="8" fill="#fff"/><rect x="52" y="68" width="52" height="6" fill="#e8f4ff"/></g></g>
+<rect x="121" y="38" width="6" height="124" fill="#5a3a1e"/><rect x="48" y="96" width="154" height="6" fill="#5a3a1e"/>
+<rect x="32" y="170" width="186" height="8" fill="#4a2f17"/>
+<!-- sign -->
+<rect x="360" y="0" width="3" height="26" fill="#9a8a6a"/><rect x="540" y="0" width="3" height="26" fill="#9a8a6a"/>
+<rect x="296" y="24" width="316" height="52" fill="#3a2a1a"/><rect x="300" y="28" width="308" height="44" fill="#f3e9d2"/>
+<text x="454" y="58" text-anchor="middle" font-size="26" font-weight="bold" fill="#2a2a3a" letter-spacing="3">RAHUL SHARMA</text>
+<!-- clock -->
+<circle cx="822" cy="67" r="25" fill="#3a2a1a"/><circle cx="822" cy="67" r="21" fill="#f3e9d2"/>
+<rect x="821" y="52" width="2" height="16" fill="#2a2a3a"/><rect class="tick" x="821" y="56" width="2" height="12" fill="#c0392b"/><rect x="822" y="66" width="10" height="2" fill="#2a2a3a"/>
+<!-- shelves -->
+<rect x="640" y="150" width="170" height="8" fill="#6b4423"/>
+<rect x="650" y="112" width="14" height="38" fill="#d94a2b"/><rect x="666" y="106" width="12" height="44" fill="#e8962a"/><rect x="680" y="118" width="12" height="32" fill="#3b82f6"/>
+<rect x="694" y="108" width="12" height="42" fill="#8b5cf6"/><rect x="708" y="114" width="10" height="36" fill="#ec4899"/><rect x="722" y="110" width="14" height="40" fill="#3ddc5a"/>
+<rect x="640" y="215" width="170" height="8" fill="#6b4423"/>
+<text x="780" y="198" font-size="16" fill="#9aa4c7" class="z">z</text>
+<!-- lamp -->
+<rect x="236" y="204" width="34" height="10" fill="#2b2f3a"/><rect x="250" y="150" width="4" height="56" fill="#2b2f3a"/>
+<polygon points="238,150 270,150 282,118 252,118" fill="#f2c94c"/><rect x="252" y="112" width="30" height="6" fill="#d4a72c"/>
+<!-- chair -->
+<rect x="416" y="232" width="68" height="16" fill="#2b2f3a"/><rect x="447" y="248" width="6" height="40" fill="#1d2029"/><rect x="420" y="288" width="60" height="6" fill="#1d2029"/>
+<rect x="410" y="244" width="8" height="6" fill="#1d2029"/><rect x="482" y="244" width="8" height="6" fill="#1d2029"/>
+<!-- desk -->
+<rect x="210" y="214" width="480" height="14" fill="#8a5628"/><rect x="210" y="228" width="480" height="4" fill="#5e3a19"/>
+<rect x="226" y="232" width="12" height="68" fill="#6b4423"/><rect x="662" y="232" width="12" height="68" fill="#6b4423"/>
+<!-- monitor -->
+<rect x="438" y="196" width="24" height="18" fill="#232733"/><rect x="415" y="210" width="70" height="5" fill="#232733"/>
+<rect x="330" y="95" width="240" height="106" fill="#2b2f3a"/><rect x="340" y="105" width="220" height="90" fill="#0a1510"/>
+<g clip-path="url(#scr)"><g class="scroll"><text x="346" y="122" font-size="9" fill="#7CFFA0">$ git log --oneline</text><text x="346" y="136" font-size="9" fill="#4ade80">a1f3c9e feat: auth + JWT flow</text><text x="346" y="150" font-size="9" fill="#4ade80">9bd02e7 fix: redis cache TTL</text><text x="346" y="164" font-size="9" fill="#4ade80">4c7e118 perf: lazy load routes</text><text x="346" y="178" font-size="9" fill="#4ade80">e02ab35 feat: dashboard charts</text><text x="346" y="192" font-size="9" fill="#4ade80">71d9f40 refactor: clean API layer</text><text x="346" y="206" font-size="9" fill="#4ade80">3fa8c62 test: add jest suites</text><text x="346" y="220" font-size="9" fill="#4ade80">c5b9d01 chore: docker compose up</text><text x="346" y="234" font-size="9" fill="#7CFFA0">$ git log --oneline</text><text x="346" y="248" font-size="9" fill="#4ade80">a1f3c9e feat: auth + JWT flow</text><text x="346" y="262" font-size="9" fill="#4ade80">9bd02e7 fix: redis cache TTL</text><text x="346" y="276" font-size="9" fill="#4ade80">4c7e118 perf: lazy load routes</text><text x="346" y="290" font-size="9" fill="#4ade80">e02ab35 feat: dashboard charts</text><text x="346" y="304" font-size="9" fill="#4ade80">71d9f40 refactor: clean API layer</text><text x="346" y="318" font-size="9" fill="#4ade80">3fa8c62 test: add jest suites</text><text x="346" y="332" font-size="9" fill="#4ade80">c5b9d01 chore: docker compose up</text></g></g>
+<rect class="blink" x="346" y="186" width="6" height="8" fill="#7CFFA0"/>
+<rect x="352" y="208" width="130" height="6" fill="#3a3f4d"/>
+<!-- mug -->
+<rect x="598" y="194" width="20" height="20" fill="#f5f5f5"/><rect x="618" y="198" width="6" height="10" fill="#f5f5f5"/><rect x="602" y="198" width="12" height="4" fill="#6b3a1a"/>
+<rect class="steam" x="604" y="184" width="3" height="8" fill="#cfd8dc"/><rect class="steam" x="611" y="182" width="3" height="8" fill="#cfd8dc" style="animation-delay:1s"/>
+<!-- plant -->
+<rect x="76" y="262" width="44" height="38" fill="#b5532a"/><rect x="72" y="258" width="52" height="8" fill="#c9622f"/>
+<rect x="96" y="214" width="6" height="46" fill="#2f8f3a"/><rect x="72" y="224" width="26" height="10" fill="#3ddc5a"/><rect x="100" y="206" width="30" height="10" fill="#3ddc5a"/>
+<rect x="78" y="238" width="20" height="8" fill="#2f8f3a"/><rect x="100" y="228" width="26" height="8" fill="#2f8f3a"/>
+<!-- cat -->
+<rect x="716" y="288" width="64" height="18" fill="#e8963a"/><rect x="772" y="278" width="22" height="22" fill="#e8963a"/>
+<rect x="772" y="270" width="6" height="8" fill="#e8963a"/><rect x="788" y="270" width="6" height="8" fill="#e8963a"/>
+<rect x="778" y="290" width="4" height="2" fill="#2a2a3a"/><rect x="786" y="290" width="4" height="2" fill="#2a2a3a"/>
+<rect x="696" y="296" width="24" height="6" fill="#c97a28"/><rect x="730" y="288" width="4" height="18" fill="#c97a28"/><rect x="746" y="288" width="4" height="18" fill="#c97a28"/>
+<text x="800" y="262" font-size="14" fill="#9aa4c7" class="z">Z</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZjdlZmJiNC1jMThiLTRiNGYtYjNlYy01YmFmNGIwNjJmOTYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOHnXfzwYIbgK+IpfLx1jWAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplZmVhMjgyZS1lNTkzLTRiODYtOTg2ZS1lYmY5ZDMwMGIzYzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDBMiivl3E6Qe5BlD08khQgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggDPxDE2oWmNJ6VUCcFSmA8ih1OhMcxjzntgVj7KYGogukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMhDqV1si8tfl8bQU+/aQgoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGOz0+xtqnE8TKoSvGFBnFaD2ijTuVwapwBZh7rIl4lXZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSCnZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJmN2VmYmI0LWMxOGItNGI0Zi1iM2VjLTViYWY0YjA2MmY5Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFmMDQxMTJiLWU5YjgtNDkxZC1hMWI2LTc1NmI2NGNhOGEwOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAM/EMTahaY0npVQJwVKYDyKHU6ExzGPOe2BWPspgaiC6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUCURHaN5VJ1OqjXthJU3hVhcZR1SIjuAmbeTnn8JurGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggECLi+z1jW2HSaNOueEKGAmHfXvghFiW5ka53N+VqgUZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFiGqWuFoQnylRcHeS/e4Xa1NT5p4Hb6kAUpGmfgER2TLi7WoOXEOHdvysUMrtcSbSn7Mi2wSUIjxcNmYqX6RBU=</c2pa:manifest></metadata></svg>

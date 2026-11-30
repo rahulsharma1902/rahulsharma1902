@@ -1,65 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" shape-rendering="crispEdges" font-family="'Courier New', Courier, monospace" xmlns:c2pa="http://c2pa.org/manifest">
-<style>
-.scroll{animation:sc 9s linear infinite} @keyframes sc{from{transform:translateY(0)}to{transform:translateY(-112px)}}
-.blink{animation:bl 1s steps(1) infinite} @keyframes bl{50%{opacity:0}}
-.z{animation:zz 3s ease-in-out infinite} @keyframes zz{0%,100%{transform:translateY(0);opacity:.9}50%{transform:translateY(-8px);opacity:.3}}
-.steam{animation:st 2.4s ease-in-out infinite} @keyframes st{0%{transform:translateY(0);opacity:.8}100%{transform:translateY(-14px);opacity:0}}
-.sun{animation:sn 4s steps(2) infinite} @keyframes sn{50%{opacity:.75}}
-.cloud{animation:cl 14s linear infinite} @keyframes cl{from{transform:translateX(-30px)}to{transform:translateX(150px)}}
-.tick{transform-origin:822px 67px;animation:tk 12s linear infinite} @keyframes tk{to{transform:rotate(360deg)}}
-</style>
-<defs><clipPath id="scr"><rect x="340" y="105" width="220" height="90"/></clipPath><clipPath id="win"><rect x="48" y="38" width="154" height="124"/></clipPath></defs>
-<rect width="900" height="360" fill="#1b2140"/>
-<rect x="0" y="0" width="20" height="300" fill="#151a33"/><rect x="60" y="0" width="20" height="300" fill="#151a33"/><rect x="120" y="0" width="20" height="300" fill="#151a33"/><rect x="180" y="0" width="20" height="300" fill="#151a33"/><rect x="240" y="0" width="20" height="300" fill="#151a33"/><rect x="300" y="0" width="20" height="300" fill="#151a33"/><rect x="360" y="0" width="20" height="300" fill="#151a33"/><rect x="420" y="0" width="20" height="300" fill="#151a33"/><rect x="480" y="0" width="20" height="300" fill="#151a33"/><rect x="540" y="0" width="20" height="300" fill="#151a33"/><rect x="600" y="0" width="20" height="300" fill="#151a33"/><rect x="660" y="0" width="20" height="300" fill="#151a33"/><rect x="720" y="0" width="20" height="300" fill="#151a33"/><rect x="780" y="0" width="20" height="300" fill="#151a33"/><rect x="840" y="0" width="20" height="300" fill="#151a33"/>
-<rect y="300" width="900" height="60" fill="#6b4423"/>
-<rect x="0" y="318" width="900" height="3" fill="#4f3118"/><rect x="0" y="336" width="900" height="3" fill="#4f3118"/>
-<rect y="296" width="900" height="6" fill="#4f3118"/>
-<!-- window -->
-<rect x="40" y="30" width="170" height="140" fill="#5a3a1e"/>
-<rect x="48" y="38" width="154" height="124" fill="#6cc3ff"/>
-<g clip-path="url(#win)"><rect class="sun" x="150" y="52" width="30" height="30" fill="#ffd93b"/>
-<g class="cloud"><rect x="60" y="60" width="40" height="10" fill="#fff"/><rect x="68" y="52" width="24" height="8" fill="#fff"/><rect x="52" y="68" width="52" height="6" fill="#e8f4ff"/></g></g>
-<rect x="121" y="38" width="6" height="124" fill="#5a3a1e"/><rect x="48" y="96" width="154" height="6" fill="#5a3a1e"/>
-<rect x="32" y="170" width="186" height="8" fill="#4a2f17"/>
-<!-- sign -->
-<rect x="360" y="0" width="3" height="26" fill="#9a8a6a"/><rect x="540" y="0" width="3" height="26" fill="#9a8a6a"/>
-<rect x="296" y="24" width="316" height="52" fill="#3a2a1a"/><rect x="300" y="28" width="308" height="44" fill="#f3e9d2"/>
-<text x="454" y="58" text-anchor="middle" font-size="26" font-weight="bold" fill="#2a2a3a" letter-spacing="3">RAHUL SHARMA</text>
-<!-- clock -->
-<circle cx="822" cy="67" r="25" fill="#3a2a1a"/><circle cx="822" cy="67" r="21" fill="#f3e9d2"/>
-<rect x="821" y="52" width="2" height="16" fill="#2a2a3a"/><rect class="tick" x="821" y="56" width="2" height="12" fill="#c0392b"/><rect x="822" y="66" width="10" height="2" fill="#2a2a3a"/>
-<!-- shelves -->
-<rect x="640" y="150" width="170" height="8" fill="#6b4423"/>
-<rect x="650" y="112" width="14" height="38" fill="#d94a2b"/><rect x="666" y="106" width="12" height="44" fill="#e8962a"/><rect x="680" y="118" width="12" height="32" fill="#3b82f6"/>
-<rect x="694" y="108" width="12" height="42" fill="#8b5cf6"/><rect x="708" y="114" width="10" height="36" fill="#ec4899"/><rect x="722" y="110" width="14" height="40" fill="#3ddc5a"/>
-<rect x="640" y="215" width="170" height="8" fill="#6b4423"/>
-<text x="780" y="198" font-size="16" fill="#9aa4c7" class="z">z</text>
-<!-- lamp -->
-<rect x="236" y="204" width="34" height="10" fill="#2b2f3a"/><rect x="250" y="150" width="4" height="56" fill="#2b2f3a"/>
-<polygon points="238,150 270,150 282,118 252,118" fill="#f2c94c"/><rect x="252" y="112" width="30" height="6" fill="#d4a72c"/>
-<!-- chair -->
-<rect x="416" y="232" width="68" height="16" fill="#2b2f3a"/><rect x="447" y="248" width="6" height="40" fill="#1d2029"/><rect x="420" y="288" width="60" height="6" fill="#1d2029"/>
-<rect x="410" y="244" width="8" height="6" fill="#1d2029"/><rect x="482" y="244" width="8" height="6" fill="#1d2029"/>
-<!-- desk -->
-<rect x="210" y="214" width="480" height="14" fill="#8a5628"/><rect x="210" y="228" width="480" height="4" fill="#5e3a19"/>
-<rect x="226" y="232" width="12" height="68" fill="#6b4423"/><rect x="662" y="232" width="12" height="68" fill="#6b4423"/>
-<!-- monitor -->
-<rect x="438" y="196" width="24" height="18" fill="#232733"/><rect x="415" y="210" width="70" height="5" fill="#232733"/>
-<rect x="330" y="95" width="240" height="106" fill="#2b2f3a"/><rect x="340" y="105" width="220" height="90" fill="#0a1510"/>
-<g clip-path="url(#scr)"><g class="scroll"><text x="346" y="122" font-size="9" fill="#7CFFA0">$ git log --oneline</text><text x="346" y="136" font-size="9" fill="#4ade80">a1f3c9e feat: auth + JWT flow</text><text x="346" y="150" font-size="9" fill="#4ade80">9bd02e7 fix: redis cache TTL</text><text x="346" y="164" font-size="9" fill="#4ade80">4c7e118 perf: lazy load routes</text><text x="346" y="178" font-size="9" fill="#4ade80">e02ab35 feat: dashboard charts</text><text x="346" y="192" font-size="9" fill="#4ade80">71d9f40 refactor: clean API layer</text><text x="346" y="206" font-size="9" fill="#4ade80">3fa8c62 test: add jest suites</text><text x="346" y="220" font-size="9" fill="#4ade80">c5b9d01 chore: docker compose up</text><text x="346" y="234" font-size="9" fill="#7CFFA0">$ git log --oneline</text><text x="346" y="248" font-size="9" fill="#4ade80">a1f3c9e feat: auth + JWT flow</text><text x="346" y="262" font-size="9" fill="#4ade80">9bd02e7 fix: redis cache TTL</text><text x="346" y="276" font-size="9" fill="#4ade80">4c7e118 perf: lazy load routes</text><text x="346" y="290" font-size="9" fill="#4ade80">e02ab35 feat: dashboard charts</text><text x="346" y="304" font-size="9" fill="#4ade80">71d9f40 refactor: clean API layer</text><text x="346" y="318" font-size="9" fill="#4ade80">3fa8c62 test: add jest suites</text><text x="346" y="332" font-size="9" fill="#4ade80">c5b9d01 chore: docker compose up</text></g></g>
-<rect class="blink" x="346" y="186" width="6" height="8" fill="#7CFFA0"/>
-<rect x="352" y="208" width="130" height="6" fill="#3a3f4d"/>
-<!-- mug -->
-<rect x="598" y="194" width="20" height="20" fill="#f5f5f5"/><rect x="618" y="198" width="6" height="10" fill="#f5f5f5"/><rect x="602" y="198" width="12" height="4" fill="#6b3a1a"/>
-<rect class="steam" x="604" y="184" width="3" height="8" fill="#cfd8dc"/><rect class="steam" x="611" y="182" width="3" height="8" fill="#cfd8dc" style="animation-delay:1s"/>
-<!-- plant -->
-<rect x="76" y="262" width="44" height="38" fill="#b5532a"/><rect x="72" y="258" width="52" height="8" fill="#c9622f"/>
-<rect x="96" y="214" width="6" height="46" fill="#2f8f3a"/><rect x="72" y="224" width="26" height="10" fill="#3ddc5a"/><rect x="100" y="206" width="30" height="10" fill="#3ddc5a"/>
-<rect x="78" y="238" width="20" height="8" fill="#2f8f3a"/><rect x="100" y="228" width="26" height="8" fill="#2f8f3a"/>
-<!-- cat -->
-<rect x="716" y="288" width="64" height="18" fill="#e8963a"/><rect x="772" y="278" width="22" height="22" fill="#e8963a"/>
-<rect x="772" y="270" width="6" height="8" fill="#e8963a"/><rect x="788" y="270" width="6" height="8" fill="#e8963a"/>
-<rect x="778" y="290" width="4" height="2" fill="#2a2a3a"/><rect x="786" y="290" width="4" height="2" fill="#2a2a3a"/>
-<rect x="696" y="296" width="24" height="6" fill="#c97a28"/><rect x="730" y="288" width="4" height="18" fill="#c97a28"/><rect x="746" y="288" width="4" height="18" fill="#c97a28"/>
-<text x="800" y="262" font-size="14" fill="#9aa4c7" class="z">Z</text>
-<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiZjdlZmJiNC1jMThiLTRiNGYtYjNlYy01YmFmNGIwNjJmOTYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaOHnXfzwYIbgK+IpfLx1jWAAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplZmVhMjgyZS1lNTkzLTRiODYtOTg2ZS1lYmY5ZDMwMGIzYzVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDBMiivl3E6Qe5BlD08khQgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggDPxDE2oWmNJ6VUCcFSmA8ih1OhMcxjzntgVj7KYGogukZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMhDqV1si8tfl8bQU+/aQgoAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGOz0+xtqnE8TKoSvGFBnFaD2ijTuVwapwBZh7rIl4lXZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSCnZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmJmN2VmYmI0LWMxOGItNGI0Zi1iM2VjLTViYWY0YjA2MmY5Ni9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmFmMDQxMTJiLWU5YjgtNDkxZC1hMWI2LTc1NmI2NGNhOGEwOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAM/EMTahaY0npVQJwVKYDyKHU6ExzGPOe2BWPspgaiC6JjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUCURHaN5VJ1OqjXthJU3hVhcZR1SIjuAmbeTnn8JurGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggECLi+z1jW2HSaNOueEKGAmHfXvghFiW5ka53N+VqgUZ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFiGqWuFoQnylRcHeS/e4Xa1NT5p4Hb6kAUpGmfgER2TLi7WoOXEOHdvysUMrtcSbSn7Mi2wSUIjxcNmYqX6RBU=</c2pa:manifest></metadata></svg>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0b1210,50:14301f,100:3ddc5a&height=200&section=header&text=RAHUL%20SHARMA&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=Full%20Stack%20Developer%20•%20Player%20One&descAlignY=64&descSize=18" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3DDC5A&center=true&vCenter=true&width=600&lines=%24+git+log+--oneline;feat%3A+shipping+scalable+apps+☕;perf%3A+clean+architecture+over+spaghetti+🍝;status%3A+open+to+cool+projects+🚀" alt="typing"/>
+
+<br/><br/>
+
+<a href="https://github.com/rahulsharma1902"><img src="https://img.shields.io/badge/GitHub-rahulsharma1902-3ddc5a?style=flat-square&logo=github&logoColor=black"/></a>
+<a href="mailto:rahulanku1902@gmail.com"><img src="https://img.shields.io/badge/Email-rahulanku1902%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+
+</div>
+
+## `> ABOUT`
+
+**Rahul Sharma | Full Stack Developer**
+MERN · Laravel · Next.js · Nuxt.js · Node.js · MongoDB · MySQL · Express · CodeIgniter
+Building scalable, fast, clean web apps.
+
+## `> STATS`
+
+<div align="center">
+
+![commits](https://img.shields.io/badge/COMMITS-57-3ddc5a?style=for-the-badge&labelColor=111a19)
+![prs](https://img.shields.io/badge/PULL_REQS-54-3ddc5a?style=for-the-badge&labelColor=111a19)
+![repos](https://img.shields.io/badge/REPOS-38-3ddc5a?style=for-the-badge&labelColor=111a19)
+![streak](https://img.shields.io/badge/BEST_STREAK-5D-3ddc5a?style=for-the-badge&labelColor=111a19)
+
+</div>
+
+## `> PROJECTS`
+
+| 🕹️ Project | What it is | Tech |
+|---|---|---|
+| [**manu-photographer**](https://github.com/rahulsharma1902/manu-photographer) | Photographer portfolio website | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
+| [**rahul**](https://github.com/rahulsharma1902/rahul) | Personal playground repo | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| [**shop-getproluv**](https://github.com/rahulsharma1902/shop-getproluv) | E-commerce storefront | ![Web](https://img.shields.io/badge/Web_App-3ddc5a?style=flat-square) |
+| [**gaming-dash**](https://github.com/rahulsharma1902/gaming-dash) | Gaming dashboard UI | ![TS](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+
+## `> LOADOUT`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=js,ts,php,py,html,css,react,nextjs,nuxtjs,vue,redux,tailwind,bootstrap,sass&theme=dark"/><br/><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,laravel,codeigniter,graphql,mysql,postgres,mongodb,sqlite,redis,prisma,firebase&theme=dark"/><br/><br/>
+<img src="https://skillicons.dev/icons?i=docker,aws,nginx,githubactions,vercel,netlify,linux,git,github,vscode,postman,jest,sentry,figma,npm&theme=dark"/>
+
+</div>
+
+## `> CURRENTLY`
+
+```bash
+rahul@dev:~$ cat now.txt
+🔭 building   → scalable full-stack apps (Next.js + Node.js)
+🌱 learning   → TypeScript · System Design · Docker
+⚡ obsessed   → performance: caching, lazy loading, query tuning
+🤝 open to    → collabs · freelance · cool side projects
+```
+
+<div align="center">
+
+<a href="mailto:rahulanku1902@gmail.com"><img src="https://img.shields.io/badge/Say_Hi-rahulanku1902%40gmail.com-3ddc5a?style=for-the-badge&logo=gmail&logoColor=black"/></a>
+
+<sub>GAME OVER? NAH. INSERT COFFEE TO CONTINUE ☕</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3ddc5a,50:14301f,100:0b1210&height=100&section=footer" width="100%"/>
+
+</div>

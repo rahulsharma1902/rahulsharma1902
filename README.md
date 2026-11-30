@@ -28,15 +28,6 @@ Building scalable, fast, clean web apps.
 
 </div>
 
-## `> PROJECTS`
-
-| 🕹️ Project | What it is | Tech |
-|---|---|---|
-| [**manu-photographer**](https://github.com/rahulsharma1902/manu-photographer) | Photographer portfolio website | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
-| [**rahul**](https://github.com/rahulsharma1902/rahul) | Personal playground repo | ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| [**shop-getproluv**](https://github.com/rahulsharma1902/shop-getproluv) | E-commerce storefront | ![Web](https://img.shields.io/badge/Web_App-3ddc5a?style=flat-square) |
-| [**gaming-dash**](https://github.com/rahulsharma1902/gaming-dash) | Gaming dashboard UI | ![TS](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-
 ## `> LOADOUT`
 
 <div align="center">
